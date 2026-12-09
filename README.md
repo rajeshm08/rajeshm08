@@ -72,15 +72,12 @@
 
 ---
 
-## 🏆 GitHub Trophies
 
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=rajeshm08&theme=tokyonight&no-frame=true&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
 
 ---
+<div align="center">
+<img src="https://raw.githubusercontent.com/rajeshm08/rajeshm08/output/github-snake-dark.svg" alt="Snake animation" />
+</div>
 
 ## 🤝 Let's Connect
 
